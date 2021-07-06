@@ -8,6 +8,7 @@ We are aiming for a mainnet release in Q4. The following priorities still need t
 - Onboarding
 - Visualise PoX cycle in product
 - Finalise DIKO incentives
+- Check all dynamic contract resolutions (e.g. .arkadiko-dao contract-call). Will they always resolve to the correct address?
 
 The following can be launched post mainnet launch:
 
