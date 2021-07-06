@@ -2,13 +2,16 @@ All documentation related to the product, incentives, governance token etc can b
 
 We are aiming for a mainnet release in Q4. The following priorities still need to be finished:
 
-1. Remove Liquidity (UI only)
-2. Stake/unstake DIKO (UI only)
-3. Stake/unstake LP tokens (UI only)
-4. Marketing page
-5. Governance (UI only)
-6. Liquidity/Pool overview (UI only)
-7. Onboarding
-8. Visualise PoX cycle in product
-9. Stable Swap (smart contracts)
-10. Finalise DIKO incentives
+- Remove Liquidity (UI only)
+- Stake/unstake DIKO (UI only)
+- Stake/unstake LP tokens (UI only)
+- Marketing page
+- Governance (UI only)
+- Liquidity/Pool overview (UI only)
+- Onboarding
+- Visualise PoX cycle in product
+- Finalise DIKO incentives
+
+The following can be launched post mainnet launch:
+
+- Stable Swap (smart contracts + UI). Can be launched later as well.
