@@ -4,10 +4,15 @@ We are aiming for a mainnet release in Q4. The following priorities still need t
 
 - Marketing page
 - xSTX staking pool?
-- Liquidity/Pool overview (UI only)
 - Onboarding
 - Visualise PoX cycle in product
 - Finalise DIKO incentives
+- Liquidity/Pool overview (UI only)
+
+The following needs to be tested thoroughly with real data:
+- Collateral auctions
+- Debt auctions
+- PoX cycle payouts
 - Check all dynamic contract resolutions (e.g. .arkadiko-dao contract-call). Will they always resolve to the correct address?
 
 The following can be launched post mainnet launch:
