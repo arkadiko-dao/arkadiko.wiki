@@ -13,4 +13,4 @@ We are aiming for a mainnet release in Q4. The following priorities still need t
 
 The following can be launched post mainnet launch:
 
-- Stable Swap (smart contracts + UI). Can be launched later as well.
+- Stable Swap (smart contracts + UI)
