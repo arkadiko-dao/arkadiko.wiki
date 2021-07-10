@@ -13,6 +13,7 @@ The following needs to be tested thoroughly with real data:
 - Collateral auctions
 - Debt auctions
 - PoX cycle payouts
+- Check all list lengths and constraints 
 - Check all dynamic contract resolutions (e.g. .arkadiko-dao contract-call). Will they always resolve to the correct address?
 
 The following can be launched post mainnet launch:
