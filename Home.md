@@ -4,7 +4,6 @@ We are aiming for a mainnet release in Q4. The following priorities still need t
 
 - Marketing page
 - xSTX staking pool?
-- Improve auctions: mint DIKO with debt auction, create Arkadiko buffer
 - Liquidity/Pool overview (UI only)
 - Onboarding
 - Visualise PoX cycle in product
