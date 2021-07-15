@@ -3,10 +3,7 @@ All documentation related to the product, incentives, governance token etc can b
 We are aiming for a mainnet release in Q4. The following priorities still need to be finished:
 
 - Marketing page
-- xSTX staking pool?
 - Onboarding
-- Visualise PoX cycle in product
-- Finalise DIKO incentives
 - Liquidity/Pool overview (UI only)
 
 The following needs to be tested thoroughly with real data:
@@ -18,4 +15,5 @@ The following needs to be tested thoroughly with real data:
 
 The following can be launched post mainnet launch:
 
+- xSTX staking pool?
 - Stable Swap (smart contracts + UI)
