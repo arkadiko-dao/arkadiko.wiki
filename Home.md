@@ -3,6 +3,7 @@ All documentation related to the product, incentives, governance token etc can b
 We are aiming for a mainnet release in Q4. The following priorities still need to be finished:
 
 - Marketing page
+- Vault overview page (too many actions with same visibility/hierarchy, burning is confusing etc)
 - Onboarding
 - Liquidity/Pool overview (UI only)
 
