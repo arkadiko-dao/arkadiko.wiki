@@ -5,7 +5,6 @@ We are aiming for a mainnet release in Q4. The following priorities still need t
 - Marketing page
 - Vault overview page (too many actions with same visibility/hierarchy, burning is confusing etc)
 - Onboarding
-- Pay off stablecoin loan automatically
 - Liquidity/Pool overview (UI only)
 
 The following needs to be tested thoroughly with real data:
