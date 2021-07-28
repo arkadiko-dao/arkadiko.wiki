@@ -6,6 +6,7 @@ We are aiming for a mainnet release in Q4. The following priorities still need t
 - Onboarding
 - Liquidity/Pool overview (UI only)
 - 10-day staking cooldown?
+- Run through all TODOs in code
 
 Documentation:
 - Make flow chart of how Arkadiko makes money
