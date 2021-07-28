@@ -9,6 +9,7 @@ We are aiming for a mainnet release in Q4. The following priorities still need t
 Documentation:
 - Make flow chart of how Arkadiko makes money
 - Make simulation of how 10% stacking yield postively impacts liquidation risk
+- Make chart of initial liquid supply
 
 The following needs to be tested thoroughly with real data:
 - Collateral auctions
