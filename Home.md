@@ -5,6 +5,7 @@ We are aiming for a mainnet release in Q4. The following priorities still need t
 - Vault overview page (too many actions with same visibility/hierarchy, burning is confusing etc)
 - Onboarding
 - Liquidity/Pool overview (UI only)
+- 10-day staking cooldown?
 
 Documentation:
 - Make flow chart of how Arkadiko makes money
