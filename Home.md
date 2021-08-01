@@ -6,6 +6,7 @@ We are aiming for a mainnet release in Q4. The following priorities still need t
 - Onboarding
 - Liquidity/Pool overview (UI only)
 - 2nd stacker contract
+- Turn off revenue on Swap
 
 Documentation:
 - Make flow chart of how Arkadiko makes money
