@@ -5,7 +5,6 @@ We are aiming for a mainnet release in Q4. The following priorities still need t
 - Vault overview page (too many actions with same visibility/hierarchy, burning is confusing etc)
 - Onboarding
 - Liquidity/Pool overview (UI only)
-- 2nd stacker contract
 - Turn off revenue on Swap
 
 Documentation:
