@@ -6,6 +6,7 @@ We are aiming for a mainnet release in Q4. The following priorities still need t
 - Onboarding
 - Liquidity/Pool overview (UI only)
 - Turn off revenue on Swap
+- Manage kill switch through guardian keys and not DAO
 
 Documentation:
 - Make flow chart of how Arkadiko makes money
