@@ -6,7 +6,6 @@ We are aiming for a mainnet release in Q4. The following priorities still need t
 - Onboarding
 - Liquidity/Pool overview (UI only)
 - Turn off revenue on Swap
-- Manage kill switch through guardian keys and not DAO
 - Make liquidation penalty more favourable for keepers
 
 Documentation:
